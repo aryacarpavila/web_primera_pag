@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOTICIAS!</title>
+</head>
+<body>
+
+    <header>
+    <h1>Noticas al día</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <!-- PRACTICA DOS: parte dos -->
+
+    <main>      
+        <section>
+        <h2>Datos Personales</h2>
+        
+        <form action="#" method="post">
+            <fieldset>
+                <legend><b>Datos Personales</b></legend>
+                
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Paul Atreides" required>
+                
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="noobmaster69@gmail.com" required>
+                
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" placeholder="123456789">
+                
+                <label for="fecha">Fecha de nacimiento:</label>
+                <input type="date" id="fecha" name="fecha">
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="18" max="100">
+                
+            </fieldset>
+            
+            <fieldset>
+                <legend><b>Tipo de Consulta</b></legend>
+                    <label><input type="radio" name="consulta" value="soporte"> Soporte Técnico</label>
+                    <label><input type="radio" name="consulta" value="informacion"> Información</label>
+                    <label><input type="radio" name="consulta" value="colaboracion"> Colaboración</label>
+                    <label><input type="radio" name="consulta" value="otro"> Otro</label>
+
+                    <br>
+                    <br>
+
+                <legend><b>Temas de Interés</b></legend>
+                    <label><input type="checkbox" name="intereses" value="hardware"> Hardware</label>
+                    <label><input type="checkbox" name="intereses" value="software"> Software</label>
+                    <label><input type="checkbox" name="intereses" value="gadgets"> Gadgets</label>
+                    <label><input type="checkbox" name="intereses" value="ia"> Inteligencia Artificial</label>  
+                    <br>
+                    <br>
+                <label for="archivo"><b>Subir archivo: </label>
+                <input type="file" id="archivo" name="archivo" accept=".pdf">
+
+                <br>
+                <br>
+
+                <label for="mensaje"><b>Mensajes: </b></label>
+                <textarea id="mensaje" name="mensaje" rows="2" placeholder="Escribe tus comentarios aquí..."required></textarea>
+
+            </fieldset>
+            
+            <!--Botones-->
+            <div style="margin-top: 20px;">
+                <button type="submit">Enviar consulta</button>
+                <button type="reset">Limpiar Formulario</button>
+            </div>
+        </form>
+    </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025. Todos los derechos reservados. Ariana Figuera</p>
+        <address>
+            Contacto: <a href="mailto:anfiguera.23@est.ucab.edu.ve">anfiguera.23@est.ucab.edu.ve</a>
+        </address>
+    </footer>
+
+</body>
+</html>
